@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.709" height="734.022" viewBox="0 0 301.709 734.022">
+  <defs>
+    <filter id="Path_106921" x="0" y="0" width="301.709" height="734.022" filterUnits="userSpaceOnUse">
+      <feOffset dy="15" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="12.5" result="blur"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <linearGradient id="linear-gradient" y1="0.5" x2="1" y2="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#0d1a3d"/>
+      <stop offset="0.079" stop-color="#364a80"/>
+      <stop offset="0.921" stop-color="#354981"/>
+      <stop offset="1" stop-color="#0d1a3d"/>
+    </linearGradient>
+    <radialGradient id="radial-gradient" cx="0.5" cy="0.5" r="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#20346e"/>
+      <stop offset="1" stop-color="#24366a"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient-2" cx="0.5" cy="0.5" r="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#113cad"/>
+      <stop offset="0.852" stop-color="#0f2c76"/>
+      <stop offset="1" stop-color="#0d1b3f"/>
+    </radialGradient>
+    <filter id="Path_106923" x="67.814" y="52.4" width="166.936" height="166.938" filterUnits="userSpaceOnUse">
+      <feOffset input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-2"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur-2"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="Group_95156" data-name="Group 95156" transform="translate(27.215 22.5)">
+    <g id="Group_95146" data-name="Group 95146" transform="translate(10.285)">
+      <g transform="matrix(1, 0, 0, 1, -37.5, -22.5)" filter="url(#Path_106921)">
+        <path id="Path_106921-2" data-name="Path 106921" d="M247.044,154.07c-21.641-30.444-53.616-47.9-87.725-47.9-22.715,0-44.632,7.718-63.384,22.32-31.291,24.368-49.971,64.869-49.971,108.341v397.7c0,36.785,13.564,72.067,37.215,96.8,20.884,21.837,47.926,33.862,76.14,33.862,23.47,0,45.992-8.2,65.127-23.706,30.2-24.474,48.228-64.457,48.228-106.955v-397.7C272.675,206.715,263.574,177.325,247.044,154.07Z" transform="translate(-8.47 -83.67)" fill="#ffd653"/>
+      </g>
+      <path id="Path_106922" data-name="Path 106922" d="M155.908,754.909h0c-27.532,0-52.622-12.082-71.525-31.913-21.476-22.531-34.963-55.06-34.963-91.234v-399c0-42.506,18.624-79.983,46.95-102.114,16.995-13.278,37.484-21.032,59.538-21.032h0c33.218,0,62.883,17.589,82.412,45.154,15.047,21.237,24.076,48.4,24.076,77.993v399c0,41.681-17.907,78.528-45.312,100.809C199.775,746.645,178.676,754.909,155.908,754.909Z" transform="translate(-42.554 -102.753)" fill="#fff"/>
+    </g>
+    <path id="Path_106924" data-name="Path 106924" d="M281.054,263.333H48.064a7.4,7.4,0,0,1-7.405-7.4V216.941a7.4,7.4,0,0,1,7.405-7.4h232.99a7.4,7.4,0,0,1,7.4,7.4v38.988a7.4,7.4,0,0,1-7.4,7.4Z" transform="translate(-40.659 -4.089)" fill="url(#linear-gradient)"/>
+    <rect id="Rectangle_7181" data-name="Rectangle 7181" width="219.327" height="7.297" transform="translate(14.237 259.244)" fill="#a0a0a0"/>
+    <g id="Group_95148" data-name="Group 95148" transform="translate(41.658 30.961)">
+      <ellipse id="Ellipse_998" data-name="Ellipse 998" cx="82.409" cy="82.409" rx="82.409" ry="82.409" transform="translate(0)" fill="url(#radial-gradient)"/>
+      <ellipse id="Ellipse_999" data-name="Ellipse 999" cx="74.468" cy="74.468" rx="74.468" ry="74.468" transform="translate(7.94 7.94)" fill="url(#radial-gradient-2)"/>
+      <g transform="matrix(1, 0, 0, 1, -68.87, -53.46)" filter="url(#Path_106923)">
+        <path id="Path_106923-2" data-name="Path 106923" d="M140,125.709a74.469,74.469,0,1,0,74.468,74.47A74.469,74.469,0,0,0,140,125.709Zm0,140.853a66.384,66.384,0,1,1,66.385-66.383A66.384,66.384,0,0,1,140,266.562Z" transform="translate(11.28 -64.31)" fill="#fff"/>
+      </g>
+    </g>
+    <g id="Group_95152" data-name="Group 95152" transform="translate(33.211 67.764)">
+      <g id="Group_95145" data-name="Group 95145" transform="translate(0 217.197)">
+        <text id="Available_Base_Currencies_USD_EUR_GBP_Spreads_From_1.6_pips_Max_Leverage_1:500_Min._Lots_0.01_Commission_Zero_commissions_Swap-Free_Islamic_Account_Option" data-name="Available Base Currencies
+USD, EUR, GBP
+
+Spreads From
+1.6 pips
+
+Max Leverage
+1:500
+
+Min. Lots
+0.01
+
+Commission
+Zero commissions
+
+Swap-Free Islamic Account Option" transform="translate(88 11)" fill="#1a1818" font-size="10" font-family="Poppins-SemiBold, Poppins" font-weight="600"><tspan x="-66.58" y="0">Available Base Currencies</tspan><tspan x="-34.49" y="14">USD, EUR, GBP</tspan><tspan x="0" y="28"></tspan><tspan x="-35.335" y="42">Spreads From</tspan><tspan x="-18.395" y="56">1.6 pips</tspan><tspan x="0" y="70"></tspan><tspan x="-35.12" y="84">Max Leverage</tspan><tspan x="-12.805" y="98">1:500</tspan><tspan x="0" y="112"></tspan><tspan x="-21.83" y="126">Min. Lots</tspan><tspan x="-9.57" y="140">0.01</tspan><tspan x="0" y="154"></tspan><tspan x="-32.235" y="168">Commission</tspan><tspan x="-46.495" y="182">Zero commissions</tspan><tspan x="0" y="196"></tspan><tspan x="-88.385" y="210">Swap-Free Islamic Account Option</tspan></text>
+        <path id="check" d="M7.81,12.62,6,14.43l5.43,5.43,9.05-9.05L18.67,9l-7.24,7.24Z" transform="translate(77.259 226.57)" fill="#ff0045" fill-rule="evenodd"/>
+      </g>
+      <g id="Group_95147" data-name="Group 95147" transform="translate(47.059)">
+        <g id="Group_33329" data-name="Group 33329" transform="translate(10.86)">
+          <text id="_1" data-name="$1" transform="translate(32 59)" fill="#fff" font-size="60" font-family="Jubilat-Bold, Jubilat" font-weight="700" letter-spacing="0.1em"><tspan x="-32.46" y="0">$1</tspan></text>
+        </g>
+        <text id="Minimum_Deposit" data-name="Minimum Deposit" transform="translate(42.861 79.5)" fill="#fff" font-size="10" font-family="Poppins-SemiBold, Poppins" font-weight="600"><tspan x="-44.86" y="0">Minimum Deposit</tspan></text>
+      </g>
+      <text id="CENT" transform="translate(86.672 172.144)" fill="#fff" font-size="27" font-family="Poppins-SemiBold, Poppins" font-weight="600" letter-spacing="0.1em"><tspan x="-39.312" y="0">CENT</tspan></text>
+    </g>
+  </g>
+</svg>

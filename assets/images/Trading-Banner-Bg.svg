@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="930" viewBox="0 0 1920 930">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_7641" data-name="Rectangle 7641" width="1920" height="930" transform="translate(0 150)" fill="#fff"/>
+    </clipPath>
+    <filter id="Path_107350" x="-73.004" y="-24" width="1243.177" height="1008.081" filterUnits="userSpaceOnUse">
+      <feOffset dx="-14" dy="16" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Path_107349" x="-46.13" y="-20.46" width="1197.43" height="969" filterUnits="userSpaceOnUse">
+      <feOffset dx="-8" dy="6" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="7" result="blur-2"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur-2"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <clipPath id="clip-path-2">
+      <path id="Path_107351" data-name="Path 107351" d="M1084.57,0h-1120V927S51.546,815.333,145.428,800.59s103.858,77.4,194.675,67.437,63.338-94.171,168.6-107.293S684.909,852.59,761.136,815.54s-6.9-135.646,52.473-203,138.776,6.264,185.035-66.426-62.73-172.544,0-224.334c58.551-48.34,94.646-57.655,116.129-138.1S1084.57,0,1084.57,0Z" transform="translate(18.301 144.54)" fill="#fff"/>
+    </clipPath>
+    <linearGradient id="linear-gradient" x1="0.5" y1="0.887" x2="0.5" y2="0.053" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#142555"/>
+      <stop offset="1" stop-color="#0d07b5"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="0.5" y1="0.887" x2="0.5" y2="0.053" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#142555"/>
+      <stop offset="1" stop-color="#01f"/>
+    </linearGradient>
+  </defs>
+  <g id="Mask_Group_20" data-name="Mask Group 20" transform="translate(0 -150)" clip-path="url(#clip-path)">
+    <g id="Group_47343" data-name="Group 47343" transform="translate(-32 137)">
+      <g transform="matrix(1, 0, 0, 1, 32, 13)" filter="url(#Path_107350)">
+        <path id="Path_107350-2" data-name="Path 107350" d="M1117.29,0H-35.424V954.081s89.511-114.929,186.136-130.1,106.888,79.66,200.362,69.405S416.263,796.464,524.6,782.959,705.956,877.5,784.41,839.365s-7.11-139.608,54-208.933,142.83,6.447,190.441-68.366-64.563-177.585,0-230.888c60.261-49.752,97.411-59.34,119.521-142.134S1117.29,0,1117.29,0Z" transform="translate(3.42 -13)" fill="#142555"/>
+      </g>
+      <g transform="matrix(1, 0, 0, 1, 32, 13)" filter="url(#Path_107349)">
+        <path id="Path_107349-2" data-name="Path 107349" d="M1084.57,0h-1120V927S51.546,815.333,145.428,800.59s103.858,77.4,194.675,67.437,63.338-94.171,168.6-107.293S684.909,852.59,761.136,815.54s-6.9-135.646,52.473-203,138.776,6.264,185.035-66.426-62.73-172.544,0-224.334c58.551-48.34,94.646-57.655,116.129-138.1S1084.57,0,1084.57,0Z" transform="translate(18.3 -5.46)" fill="#fff"/>
+      </g>
+    </g>
+    <g id="Mask_Group_19" data-name="Mask Group 19" opacity="0.1" clip-path="url(#clip-path-2)">
+      <g id="Group_47345" data-name="Group 47345" transform="translate(-373.098 116.451) rotate(13)">
+        <g id="Group_47155" data-name="Group 47155">
+          <path id="Path_107068" data-name="Path 107068" d="M1369.62,395.7c-91.127-110.461-190.338-91.284-340.513-62.255-15.33,2.962-31.183,6.026-47.574,9.054-118.191,21.823-199.437,17.6-255.683-13.308-51.537-28.319-78.444-75.823-109.6-130.829-19.336-34.139-39.333-69.442-67.639-105.019C457.3-21.424,358.262-82.281,254.242-87.549,178.817-91.359,115.028-64.4,74.808-41.1,31.222-15.846,5.161,10.629,4.9,10.894l-.854-.835C4.31,9.8,30.485-16.8,74.21-42.126,114.57-65.509,178.571-92.573,254.3-88.739,358.677-83.455,458.012-22.444,549.549,92.6c28.366,35.649,48.384,71,67.745,105.174,31.066,54.849,57.894,102.215,109.135,130.372C782.42,358.906,863.412,363.1,981.32,341.32c16.389-3.026,32.236-6.09,47.564-9.054,73.422-14.193,136.831-26.449,192.193-21.074,59.611,5.785,107.106,32.4,149.465,83.742Z" transform="translate(-4.05 89.104)" fill="#151515"/>
+        </g>
+        <g id="Group_47156" data-name="Group 47156" transform="translate(20.121 27.44)">
+          <path id="Path_107069" data-name="Path 107069" d="M1346.66,409.314c-85.185-119.66-196.743-100.246-351.143-73.374Q978,338.991,959.765,342.1c-112.926,19.071-190.173,14.565-243.1-14.176-48.694-26.442-73.942-70.756-103.176-122.066-19.77-34.7-42.18-74.032-75.058-112.264C443.921-16.305,344.071-73.467,241.663-76.3,171.085-78.255,112.781-53.239,76.291-31.917,36.734-8.8,13.575,15.087,13.346,15.325l-.858-.827c.229-.238,23.476-24.222,63.161-47.419,36.629-21.411,95.159-46.52,166.03-44.569C344.445-74.655,444.591-17.355,539.338,92.82c32.954,38.319,55.393,77.7,75.191,112.452,58.514,102.7,100.792,176.9,345.036,135.653q18.234-3.08,35.749-6.162c76.925-13.387,143.36-24.952,201.531-18.192,63.407,7.361,111.322,36.612,150.788,92.05Z" transform="translate(-12.488 77.597)" fill="#151515"/>
+        </g>
+        <g id="Group_47157" data-name="Group 47157" transform="translate(40.239 54.666)">
+          <path id="Path_107070" data-name="Path 107070" d="M1323.7,423.057c-78.679-128.91-203.154-109.569-360.743-85.08Q950.6,339.9,938,341.835c-42.676,6.51-78.894,9.526-109.884,9.529-138.763.007-173.138-60.45-217.631-138.644-20.829-36.6-44.433-78.093-82.228-118.74C430.546-11.106,329.991-64.589,229.376-64.984h-1.085c-65.081,0-117.631,22.946-150.325,42.259C42.348-1.689,21.993,19.666,21.793,19.881l-.868-.82c.2-.215,20.674-21.692,56.435-42.817,32.821-19.386,85.585-42.423,150.931-42.423h1.09c100.959.4,201.807,54.007,299.745,159.344,37.888,40.749,61.533,82.3,82.39,118.962,54.2,95.243,93.347,164.056,326.3,128.528q12.608-1.928,24.964-3.858c79.982-12.428,149.057-23.161,210.027-14.922,67.322,9.1,115.595,41.05,151.918,100.558Z" transform="translate(-20.925 66.179)" fill="#151515"/>
+        </g>
+        <g id="Group_47158" data-name="Group 47158" transform="translate(60.357 81.659)">
+          <path id="Path_107071" data-name="Path 107071" d="M1300.75,436.935c-71.634-138.109-209.44-119.222-369.013-97.351q-7.726,1.059-15.514,2.12c-102.842,13.945-172.456,8.727-219.079-16.42-43.157-23.278-64.852-61.762-89.971-106.324-21.573-38.275-46.03-81.66-89.1-124.46C417.158-5.8,316.013-55.641,217.423-53.607,101.785-51.227,30.941,23.814,30.237,24.572l-.875-.811C30.068,23,101.229-52.4,217.375-54.8c98.9-2.029,200.377,47.9,301.538,148.451,43.186,42.922,67.685,86.38,89.3,124.723,25.03,44.4,46.646,82.748,89.5,105.861,46.389,25.021,115.774,30.2,218.353,16.289q7.783-1.059,15.514-2.122c79.083-10.84,153.778-21.074,217.481-11.241,71.269,11,119.806,45.709,152.75,109.223Z" transform="translate(-29.362 54.859)" fill="#151515"/>
+        </g>
+        <g id="Group_47159" data-name="Group 47159" transform="translate(80.478 108.399)">
+          <path id="Path_107072" data-name="Path 107072" d="M1277.8,450.956c-29.182-67.008-77.571-104.28-152.283-117.3-66.121-11.52-142.518-2.449-223.4,7.156l-7.659.908c-98.007,11.572-163.986,5.921-207.638-17.774-40.48-21.971-60.321-57.825-83.3-99.342C581.532,184.873,556.614,139.841,507.9,95.16,403.663-.432,302-46.625,205.69-42.159c-105.5,4.9-166.4,70.9-167.008,71.567l-.882-.8c.606-.67,61.85-67.029,167.835-71.956C302.277-47.825,404.226-1.534,508.7,94.283c48.861,44.812,73.83,89.932,95.86,129.742,22.887,41.355,42.65,77.07,82.822,98.874,43.425,23.571,109.178,29.179,206.929,17.636l7.659-.908c80.974-9.617,157.46-18.7,223.747-7.144,35.66,6.214,64.9,17.855,89.389,35.589,27.417,19.851,48.28,46.808,63.784,82.409Z" transform="translate(-37.8 43.645)" fill="#151515"/>
+        </g>
+        <g id="Group_47160" data-name="Group 47160" transform="translate(100.594 134.875)">
+          <path id="Path_107073" data-name="Path 107073" d="M1254.85,465.135c-25.083-69.743-74.858-110.976-152.169-126.058-68.5-13.36-149.791-5.217-228.407,2.652l-1.593.16c-93.3,9.319-155.769,3.193-196.578-19.267-37.871-20.846-55.838-54.272-76.643-92.975-22.028-40.983-47-87.433-101.741-133.667C348.079-30.4,233.51-40.38,163.748-26.5,88.218-11.48,47.533,33.938,47.133,34.4l-.9-.787c.4-.46,41.36-46.184,117.281-61.285,44.572-8.863,92.305-5.608,141.87,9.681,61.917,19.1,126.883,57.14,193.1,113.062C553.4,141.447,578.429,188,600.508,229.081c20.714,38.536,38.6,71.82,76.169,92.5,40.587,22.338,102.83,28.416,195.884,19.126l1.593-.16c78.7-7.883,160.085-16.031,228.753-2.637,77.762,15.17,127.827,56.654,153.065,126.826Z" transform="translate(-46.236 32.542)" fill="#151515"/>
+        </g>
+        <g id="Group_47161" data-name="Group 47161" transform="translate(120.71 161.064)">
+          <path id="Path_107074" data-name="Path 107074" d="M1231.9,479.48c-21.146-72.859-70.291-116.868-150.247-134.545-70.82-15.657-155.786-8.78-230.748-2.711-88.747,7.189-147.824.544-185.914-20.9-35.346-19.9-51.434-51.105-70.062-87.243-21.678-42.049-46.248-89.708-107.39-137.122C337.775-19.182,228.3-28.6,162.827-16.041,91.925-2.445,55.936,39.13,55.581,39.549l-.909-.77C55.03,38.357,91.239-3.5,162.522-17.2c41.841-8.038,87.41-4.955,135.439,9.166C357.955,9.607,421.985,44.614,488.272,96.02c61.349,47.576,85.984,95.36,107.719,137.518,18.542,35.966,34.554,67.029,69.588,86.749,37.876,21.32,96.736,27.913,185.233,20.75,75.048-6.076,160.107-12.962,231.1,2.733,80.418,17.779,129.857,62.062,151.134,135.377Z" transform="translate(-54.672 21.559)" fill="#151515"/>
+        </g>
+      </g>
+    </g>
+    <path id="Path_107352" data-name="Path 107352" d="M287.648,136.869a44.244,44.244,0,1,1,44.244-44.246,44.244,44.244,0,0,1-44.244,44.246Zm0-83.244a39,39,0,1,0,39,39,39,39,0,0,0-39-39Z" transform="translate(724.887 121.833)" fill="#142555"/>
+    <path id="Path_107353" data-name="Path 107353" d="M258.9,79.378a15.5,15.5,0,1,1,15.5-15.5,15.5,15.5,0,0,1-15.5,15.5Zm0-29.16a13.662,13.662,0,1,0,13.662,13.661A13.662,13.662,0,0,0,258.9,50.218Z" transform="translate(-213.461 550.161)" fill="#142555"/>
+    <circle id="Ellipse_1129" data-name="Ellipse 1129" cx="35.672" cy="35.672" r="35.672" transform="translate(970.268 502.697)" fill="url(#linear-gradient)"/>
+    <circle id="Ellipse_1130" data-name="Ellipse 1130" cx="25.672" cy="25.672" r="25.672" transform="translate(35.268 880.328)" fill="url(#linear-gradient-2)"/>
+    <g id="Group_47347" data-name="Group 47347" transform="translate(14998.559 18848.287)">
+      <circle id="Ellipse_1004" data-name="Ellipse 1004" cx="3.359" cy="3.359" r="3.359" transform="translate(-13153.559 -18569.287)" fill="#fff"/>
+      <circle id="Ellipse_1005" data-name="Ellipse 1005" cx="3.359" cy="3.359" r="3.359" transform="translate(-13130.7 -18569.287)" fill="#fff"/>
+      <circle id="Ellipse_1006" data-name="Ellipse 1006" cx="3.359" cy="3.359" r="3.359" transform="translate(-13107.842 -18569.287)" fill="#fff"/>
+      <circle id="Ellipse_1007" data-name="Ellipse 1007" cx="3.359" cy="3.359" r="3.359" transform="translate(-13084.983 -18569.287)" fill="#fff"/>
+      <circle id="Ellipse_1008" data-name="Ellipse 1008" cx="3.359" cy="3.359" r="3.359" transform="translate(-13153.559 -18546.43)" fill="#fff"/>
+      <circle id="Ellipse_1009" data-name="Ellipse 1009" cx="3.359" cy="3.359" r="3.359" transform="translate(-13130.7 -18546.43)" fill="#fff"/>
+      <circle id="Ellipse_1010" data-name="Ellipse 1010" cx="3.359" cy="3.359" r="3.359" transform="translate(-13107.842 -18546.43)" fill="#fff"/>
+      <circle id="Ellipse_1011" data-name="Ellipse 1011" cx="3.359" cy="3.359" r="3.359" transform="translate(-13084.983 -18546.43)" fill="#fff"/>
+      <circle id="Ellipse_1012" data-name="Ellipse 1012" cx="3.359" cy="3.359" r="3.359" transform="translate(-13153.559 -18523.57)" fill="#fff"/>
+      <circle id="Ellipse_1013" data-name="Ellipse 1013" cx="3.359" cy="3.359" r="3.359" transform="translate(-13130.7 -18523.57)" fill="#fff"/>
+      <circle id="Ellipse_1014" data-name="Ellipse 1014" cx="3.359" cy="3.359" r="3.359" transform="translate(-13107.842 -18523.57)" fill="#fff"/>
+      <circle id="Ellipse_1015" data-name="Ellipse 1015" cx="3.359" cy="3.359" r="3.359" transform="translate(-13084.983 -18523.57)" fill="#fff"/>
+      <circle id="Ellipse_1016" data-name="Ellipse 1016" cx="3.359" cy="3.359" r="3.359" transform="translate(-13153.559 -18500.713)" fill="#fff"/>
+      <circle id="Ellipse_1017" data-name="Ellipse 1017" cx="3.359" cy="3.359" r="3.359" transform="translate(-13130.7 -18500.713)" fill="#fff"/>
+      <circle id="Ellipse_1018" data-name="Ellipse 1018" cx="3.359" cy="3.359" r="3.359" transform="translate(-13107.842 -18500.713)" fill="#fff"/>
+      <circle id="Ellipse_1019" data-name="Ellipse 1019" cx="3.359" cy="3.359" r="3.359" transform="translate(-13084.983 -18500.713)" fill="#fff"/>
+      <circle id="Ellipse_1020" data-name="Ellipse 1020" cx="3.359" cy="3.359" r="3.359" transform="translate(-13153.559 -18477.854)" fill="#fff"/>
+      <circle id="Ellipse_1021" data-name="Ellipse 1021" cx="3.359" cy="3.359" r="3.359" transform="translate(-13130.7 -18477.854)" fill="#fff"/>
+      <circle id="Ellipse_1022" data-name="Ellipse 1022" cx="3.359" cy="3.359" r="3.359" transform="translate(-13107.842 -18477.854)" fill="#fff"/>
+      <circle id="Ellipse_1023" data-name="Ellipse 1023" cx="3.359" cy="3.359" r="3.359" transform="translate(-13084.983 -18477.854)" fill="#fff"/>
+      <circle id="Ellipse_1024" data-name="Ellipse 1024" cx="3.359" cy="3.359" r="3.359" transform="translate(-13153.559 -18454.996)" fill="#fff"/>
+      <circle id="Ellipse_1025" data-name="Ellipse 1025" cx="3.359" cy="3.359" r="3.359" transform="translate(-13130.7 -18454.996)" fill="#fff"/>
+      <circle id="Ellipse_1026" data-name="Ellipse 1026" cx="3.359" cy="3.359" r="3.359" transform="translate(-13107.842 -18454.996)" fill="#fff"/>
+      <circle id="Ellipse_1027" data-name="Ellipse 1027" cx="3.359" cy="3.359" r="3.359" transform="translate(-13084.983 -18454.996)" fill="#fff"/>
+      <circle id="Ellipse_1028" data-name="Ellipse 1028" cx="3.359" cy="3.359" r="3.359" transform="translate(-13153.559 -18432.137)" fill="#fff"/>
+      <circle id="Ellipse_1029" data-name="Ellipse 1029" cx="3.359" cy="3.359" r="3.359" transform="translate(-13130.7 -18432.137)" fill="#fff"/>
+      <circle id="Ellipse_1030" data-name="Ellipse 1030" cx="3.359" cy="3.359" r="3.359" transform="translate(-13107.842 -18432.137)" fill="#fff"/>
+      <circle id="Ellipse_1031" data-name="Ellipse 1031" cx="3.359" cy="3.359" r="3.359" transform="translate(-13084.983 -18432.137)" fill="#fff"/>
+      <circle id="Ellipse_1032" data-name="Ellipse 1032" cx="3.359" cy="3.359" r="3.359" transform="translate(-13153.559 -18409.279)" fill="#fff"/>
+      <circle id="Ellipse_1033" data-name="Ellipse 1033" cx="3.359" cy="3.359" r="3.359" transform="translate(-13130.7 -18409.279)" fill="#fff"/>
+      <circle id="Ellipse_1034" data-name="Ellipse 1034" cx="3.359" cy="3.359" r="3.359" transform="translate(-13107.842 -18409.279)" fill="#fff"/>
+      <circle id="Ellipse_1035" data-name="Ellipse 1035" cx="3.359" cy="3.359" r="3.359" transform="translate(-13084.983 -18409.279)" fill="#fff"/>
+      <circle id="Ellipse_1036" data-name="Ellipse 1036" cx="3.359" cy="3.359" r="3.359" transform="translate(-13153.559 -18386.422)" fill="#fff"/>
+      <circle id="Ellipse_1037" data-name="Ellipse 1037" cx="3.359" cy="3.359" r="3.359" transform="translate(-13130.7 -18386.422)" fill="#fff"/>
+      <circle id="Ellipse_1038" data-name="Ellipse 1038" cx="3.359" cy="3.359" r="3.359" transform="translate(-13107.842 -18386.422)" fill="#fff"/>
+      <circle id="Ellipse_1039" data-name="Ellipse 1039" cx="3.359" cy="3.359" r="3.359" transform="translate(-13084.983 -18386.422)" fill="#fff"/>
+      <circle id="Ellipse_1040" data-name="Ellipse 1040" cx="3.359" cy="3.359" r="3.359" transform="translate(-13153.559 -18363.563)" fill="#fff"/>
+      <circle id="Ellipse_1041" data-name="Ellipse 1041" cx="3.359" cy="3.359" r="3.359" transform="translate(-13130.7 -18363.563)" fill="#fff"/>
+      <circle id="Ellipse_1042" data-name="Ellipse 1042" cx="3.359" cy="3.359" r="3.359" transform="translate(-13107.842 -18363.563)" fill="#fff"/>
+      <circle id="Ellipse_1043" data-name="Ellipse 1043" cx="3.359" cy="3.359" r="3.359" transform="translate(-13084.983 -18363.563)" fill="#fff"/>
+      <circle id="Ellipse_1044" data-name="Ellipse 1044" cx="3.359" cy="3.359" r="3.359" transform="translate(-13153.559 -18340.705)" fill="#fff"/>
+      <circle id="Ellipse_1045" data-name="Ellipse 1045" cx="3.359" cy="3.359" r="3.359" transform="translate(-13130.7 -18340.705)" fill="#fff"/>
+      <circle id="Ellipse_1046" data-name="Ellipse 1046" cx="3.359" cy="3.359" r="3.359" transform="translate(-13107.842 -18340.705)" fill="#fff"/>
+      <circle id="Ellipse_1047" data-name="Ellipse 1047" cx="3.359" cy="3.359" r="3.359" transform="translate(-13084.983 -18340.705)" fill="#fff"/>
+      <circle id="Ellipse_1048" data-name="Ellipse 1048" cx="3.359" cy="3.359" r="3.359" transform="translate(-13153.559 -18317.846)" fill="#fff"/>
+      <circle id="Ellipse_1049" data-name="Ellipse 1049" cx="3.359" cy="3.359" r="3.359" transform="translate(-13130.7 -18317.846)" fill="#fff"/>
+      <circle id="Ellipse_1050" data-name="Ellipse 1050" cx="3.359" cy="3.359" r="3.359" transform="translate(-13107.842 -18317.846)" fill="#fff"/>
+      <circle id="Ellipse_1051" data-name="Ellipse 1051" cx="3.359" cy="3.359" r="3.359" transform="translate(-13084.983 -18317.846)" fill="#fff"/>
+      <circle id="Ellipse_1052" data-name="Ellipse 1052" cx="3.359" cy="3.359" r="3.359" transform="translate(-13153.559 -18294.988)" fill="#fff"/>
+      <circle id="Ellipse_1053" data-name="Ellipse 1053" cx="3.359" cy="3.359" r="3.359" transform="translate(-13130.7 -18294.988)" fill="#fff"/>
+      <circle id="Ellipse_1054" data-name="Ellipse 1054" cx="3.359" cy="3.359" r="3.359" transform="translate(-13107.842 -18294.988)" fill="#fff"/>
+      <circle id="Ellipse_1055" data-name="Ellipse 1055" cx="3.359" cy="3.359" r="3.359" transform="translate(-13084.983 -18294.988)" fill="#fff"/>
+      <circle id="Ellipse_1056" data-name="Ellipse 1056" cx="3.359" cy="3.359" r="3.359" transform="translate(-13153.559 -18272.129)" fill="#fff"/>
+      <circle id="Ellipse_1057" data-name="Ellipse 1057" cx="3.359" cy="3.359" r="3.359" transform="translate(-13130.7 -18272.129)" fill="#fff"/>
+      <circle id="Ellipse_1058" data-name="Ellipse 1058" cx="3.359" cy="3.359" r="3.359" transform="translate(-13107.842 -18272.129)" fill="#fff"/>
+      <circle id="Ellipse_1059" data-name="Ellipse 1059" cx="3.359" cy="3.359" r="3.359" transform="translate(-13084.983 -18272.129)" fill="#fff"/>
+      <circle id="Ellipse_1060" data-name="Ellipse 1060" cx="3.359" cy="3.359" r="3.359" transform="translate(-13153.559 -18249.271)" fill="#fff"/>
+      <circle id="Ellipse_1061" data-name="Ellipse 1061" cx="3.359" cy="3.359" r="3.359" transform="translate(-13130.7 -18249.271)" fill="#fff"/>
+      <circle id="Ellipse_1062" data-name="Ellipse 1062" cx="3.359" cy="3.359" r="3.359" transform="translate(-13107.842 -18249.271)" fill="#fff"/>
+      <circle id="Ellipse_1063" data-name="Ellipse 1063" cx="3.359" cy="3.359" r="3.359" transform="translate(-13084.983 -18249.271)" fill="#fff"/>
+      <circle id="Ellipse_1064" data-name="Ellipse 1064" cx="3.359" cy="3.359" r="3.359" transform="translate(-13153.559 -18226.414)" fill="#fff"/>
+      <circle id="Ellipse_1065" data-name="Ellipse 1065" cx="3.359" cy="3.359" r="3.359" transform="translate(-13130.7 -18226.414)" fill="#fff"/>
+      <circle id="Ellipse_1066" data-name="Ellipse 1066" cx="3.359" cy="3.359" r="3.359" transform="translate(-13107.842 -18226.414)" fill="#fff"/>
+      <circle id="Ellipse_1067" data-name="Ellipse 1067" cx="3.359" cy="3.359" r="3.359" transform="translate(-13084.983 -18226.414)" fill="#fff"/>
+      <circle id="Ellipse_1068" data-name="Ellipse 1068" cx="3.359" cy="3.359" r="3.359" transform="translate(-13153.559 -18203.555)" fill="#fff"/>
+      <circle id="Ellipse_1069" data-name="Ellipse 1069" cx="3.359" cy="3.359" r="3.359" transform="translate(-13130.7 -18203.555)" fill="#fff"/>
+      <circle id="Ellipse_1070" data-name="Ellipse 1070" cx="3.359" cy="3.359" r="3.359" transform="translate(-13107.842 -18203.555)" fill="#fff"/>
+      <circle id="Ellipse_1071" data-name="Ellipse 1071" cx="3.359" cy="3.359" r="3.359" transform="translate(-13084.983 -18203.555)" fill="#fff"/>
+      <circle id="Ellipse_1072" data-name="Ellipse 1072" cx="3.359" cy="3.359" r="3.359" transform="translate(-13153.559 -18180.697)" fill="#fff"/>
+      <circle id="Ellipse_1073" data-name="Ellipse 1073" cx="3.359" cy="3.359" r="3.359" transform="translate(-13130.7 -18180.697)" fill="#fff"/>
+      <circle id="Ellipse_1074" data-name="Ellipse 1074" cx="3.359" cy="3.359" r="3.359" transform="translate(-13107.842 -18180.697)" fill="#fff"/>
+      <circle id="Ellipse_1075" data-name="Ellipse 1075" cx="3.359" cy="3.359" r="3.359" transform="translate(-13084.983 -18180.697)" fill="#fff"/>
+      <circle id="Ellipse_1076" data-name="Ellipse 1076" cx="3.359" cy="3.359" r="3.359" transform="translate(-13153.559 -18157.838)" fill="#fff"/>
+      <circle id="Ellipse_1077" data-name="Ellipse 1077" cx="3.359" cy="3.359" r="3.359" transform="translate(-13130.7 -18157.838)" fill="#fff"/>
+      <circle id="Ellipse_1078" data-name="Ellipse 1078" cx="3.359" cy="3.359" r="3.359" transform="translate(-13107.842 -18157.838)" fill="#fff"/>
+      <circle id="Ellipse_1079" data-name="Ellipse 1079" cx="3.359" cy="3.359" r="3.359" transform="translate(-13084.983 -18157.838)" fill="#fff"/>
+      <circle id="Ellipse_1080" data-name="Ellipse 1080" cx="3.359" cy="3.359" r="3.359" transform="translate(-13153.559 -18134.98)" fill="#fff"/>
+      <circle id="Ellipse_1081" data-name="Ellipse 1081" cx="3.359" cy="3.359" r="3.359" transform="translate(-13130.7 -18134.98)" fill="#fff"/>
+      <circle id="Ellipse_1082" data-name="Ellipse 1082" cx="3.359" cy="3.359" r="3.359" transform="translate(-13107.842 -18134.98)" fill="#fff"/>
+      <circle id="Ellipse_1083" data-name="Ellipse 1083" cx="3.359" cy="3.359" r="3.359" transform="translate(-13084.983 -18134.98)" fill="#fff"/>
+      <circle id="Ellipse_1084" data-name="Ellipse 1084" cx="3.359" cy="3.359" r="3.359" transform="translate(-13153.559 -18112.121)" fill="#fff"/>
+      <circle id="Ellipse_1085" data-name="Ellipse 1085" cx="3.359" cy="3.359" r="3.359" transform="translate(-13130.7 -18112.121)" fill="#fff"/>
+      <circle id="Ellipse_1086" data-name="Ellipse 1086" cx="3.359" cy="3.359" r="3.359" transform="translate(-13107.842 -18112.121)" fill="#fff"/>
+      <circle id="Ellipse_1087" data-name="Ellipse 1087" cx="3.359" cy="3.359" r="3.359" transform="translate(-13084.983 -18112.121)" fill="#fff"/>
+      <circle id="Ellipse_1088" data-name="Ellipse 1088" cx="3.359" cy="3.359" r="3.359" transform="translate(-13153.559 -18089.264)" fill="#fff"/>
+      <circle id="Ellipse_1089" data-name="Ellipse 1089" cx="3.359" cy="3.359" r="3.359" transform="translate(-13130.7 -18089.264)" fill="#fff"/>
+      <circle id="Ellipse_1090" data-name="Ellipse 1090" cx="3.359" cy="3.359" r="3.359" transform="translate(-13107.842 -18089.264)" fill="#fff"/>
+      <circle id="Ellipse_1091" data-name="Ellipse 1091" cx="3.359" cy="3.359" r="3.359" transform="translate(-13084.983 -18089.264)" fill="#fff"/>
+      <circle id="Ellipse_1092" data-name="Ellipse 1092" cx="3.359" cy="3.359" r="3.359" transform="translate(-13153.559 -18066.404)" fill="#fff"/>
+      <circle id="Ellipse_1093" data-name="Ellipse 1093" cx="3.359" cy="3.359" r="3.359" transform="translate(-13130.7 -18066.404)" fill="#fff"/>
+      <circle id="Ellipse_1094" data-name="Ellipse 1094" cx="3.359" cy="3.359" r="3.359" transform="translate(-13107.842 -18066.404)" fill="#fff"/>
+      <circle id="Ellipse_1095" data-name="Ellipse 1095" cx="3.359" cy="3.359" r="3.359" transform="translate(-13084.983 -18066.404)" fill="#fff"/>
+      <circle id="Ellipse_1096" data-name="Ellipse 1096" cx="3.359" cy="3.359" r="3.359" transform="translate(-13153.559 -18043.547)" fill="#fff"/>
+      <circle id="Ellipse_1097" data-name="Ellipse 1097" cx="3.359" cy="3.359" r="3.359" transform="translate(-13130.7 -18043.547)" fill="#fff"/>
+      <circle id="Ellipse_1098" data-name="Ellipse 1098" cx="3.359" cy="3.359" r="3.359" transform="translate(-13107.842 -18043.547)" fill="#fff"/>
+      <circle id="Ellipse_1099" data-name="Ellipse 1099" cx="3.359" cy="3.359" r="3.359" transform="translate(-13084.983 -18043.547)" fill="#fff"/>
+      <circle id="Ellipse_1100" data-name="Ellipse 1100" cx="3.359" cy="3.359" r="3.359" transform="translate(-13153.559 -18020.689)" fill="#fff"/>
+      <circle id="Ellipse_1101" data-name="Ellipse 1101" cx="3.359" cy="3.359" r="3.359" transform="translate(-13130.7 -18020.689)" fill="#fff"/>
+      <circle id="Ellipse_1102" data-name="Ellipse 1102" cx="3.359" cy="3.359" r="3.359" transform="translate(-13107.842 -18020.689)" fill="#fff"/>
+      <circle id="Ellipse_1103" data-name="Ellipse 1103" cx="3.359" cy="3.359" r="3.359" transform="translate(-13084.983 -18020.689)" fill="#fff"/>
+      <circle id="Ellipse_1104" data-name="Ellipse 1104" cx="3.359" cy="3.359" r="3.359" transform="translate(-13153.559 -17997.83)" fill="#fff"/>
+      <circle id="Ellipse_1105" data-name="Ellipse 1105" cx="3.359" cy="3.359" r="3.359" transform="translate(-13130.7 -17997.83)" fill="#fff"/>
+      <circle id="Ellipse_1106" data-name="Ellipse 1106" cx="3.359" cy="3.359" r="3.359" transform="translate(-13107.842 -17997.83)" fill="#fff"/>
+      <circle id="Ellipse_1107" data-name="Ellipse 1107" cx="3.359" cy="3.359" r="3.359" transform="translate(-13084.983 -17997.83)" fill="#fff"/>
+    </g>
+    <rect id="Rectangle_7671" data-name="Rectangle 7671" width="54.197" height="4.857" rx="2" transform="translate(870 569.184)" fill="#5f5f5f" opacity="0.325"/>
+  </g>
+</svg>
